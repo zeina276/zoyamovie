@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Film</title> 
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <div class="main-container"> 
+    <div class="navbar"><font size="5" style="margin-left: 20px; color: white;"><b>ZOYMOVIE</b></font>
+      <span class="icon"></span>
+      <input type="text" placeholder="Cari disini" style="background-color: rgb(45, 45, 45); border-radius: 9px;">
+      <a class="genre-active">Semua</a>
+       <a class="genre" data-genre="aksi">Aksi</a>
+      <a class="genre" data-genre="romansa">Romansa</a>
+      <a class="genre" data-genre="fantasi">Fantasi</a>
+      <a class="genre" data-genre="thriller">Thriller</a>
+      <a class="genre" data-genre="horor">Horor</a>
+          <a href="login.html" class="logout" style="color:black;" onclick="yo()">Logout</a>
+    </div>
+
+ 
+    <div class="movie-grid">
+      <div class="movie-card">
+        <a href="#"><img src="gambar/BeautyandBeat.jpeg" alt=""></a>
+        Beauty and the Beast
+      </div>
+
+      <div class="movie-card">
+        <a href="#"><img src="gambar/Evil Dead.jpeg" alt=""></a>
+        Evil Dead
+      </div>
+
+      <div class="movie-card">
+        <a href="#"><img src="gambar/Maleficient.jpeg" alt="Maleficent"></a>
+        Maleficent
+      </div>
+
+      <div class="movie-card">
+       <img src="gambar/LOTR.jpeg" alt="Lord of the Rings">
+        The Lord of the Rings
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/summer.jpeg" alt="">
+        500 Day of Summer
+      </div>
+
+      <div class="movie-card">
+      <img src="gambar/Megan.jpeg" alt="">
+        MEGAN
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/conjuring.jpeg" alt="">            
+          The Conjuring
+      </div>
+
+      <div class="movie-card">
+        <a href="#"><img src="gambar/titanic.jpeg" alt=""></a>
+        Titanic
+      </div>
+
+      <div class="movie-card">
+        <a href="#"><img src="gambar/narnia.jpeg" alt=""></a>
+        Narnia
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/Wednesday.jpeg" alt="">
+       Wednessday
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/joker.jpeg" alt="">
+        Joker
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/OneDay.jpeg" alt="">
+        OneDay
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/Final Destination.jpeg" alt="">
+        Final Destination
+      </div>
+
+      <div class="movie-card">
+        <img src="gambar/Bridge to Terabithia.jpeg" alt="">
+        Bridge to Terabithia
+      </div>
+
+            <div class="movie-card">
+        <img src="gambar/Jumanji.jpeg" alt="">
+        Jumanji
+      </div>
+      <div class="movie-card">
+        <img src="gambar/mazeRunner.jpeg" alt="">
+        The Maze Runner
+      </div>
+
+            <div class="movie-card">
+        <img src="gambar/Interstellar.jpeg" alt="">
+        Interstellar
+      </div>
+
+            <div class="movie-card">
+        <img src="gambar/Dark.jpeg" alt="">
+        Dark
+      </div>      
+
+            <div class="movie-card">
+        <img src="gambar/gosling.jpeg" alt="">
+        LA LA LAND
+      </div>
+      
+            <div class="movie-card">
+        <img src="gambar/Twilight.jpeg" alt="">
+        Twilight
+      </div>
+
+            <div class="movie-card">
+        <img src="gambar/Anabelle.jpeg" alt="">
+        Annabelle
+      </div>
+      
+            <div class="movie-card">
+        <img src="gambar/snowWhite.jpeg" alt="">
+        <font size="2">Snow White and the Hunstman</font>
+      </div>
+      
+
+            <div class="movie-card">
+        <img src="gambar/Cabin in the Woods.jpeg" alt="">
+        Cabin Into the Woods
+      </div>
+
+            <div class="movie-card">
+        <img src="gambar/It.jpeg" alt="">
+        It
+      </div>
+      
+            <div class="movie-card">
+        <img src="gambar/TheHeartofSea.jpeg" alt="">
+        The Heart of the Sea
+      </div>
+      
+            <div class="movie-card">
+        <img src="gambar/The Nun.jpeg" alt="">
+        The Nun
+      </div>
+            <div class="movie-card">
+        <img src="gambar/Jack.jpeg" alt="">
+        Jack the Giant Slayer
+      </div>
+      
+            <div class="movie-card">
+        <img src="gambar/HarryPotter.jpeg" alt="">
+        Harry Potter
+      </div>
+
+              <div class="movie-card">
+        <img src="gambar/Insidious.jpeg" alt="">
+        Insideous
+      </div>
+      
+            <div class="movie-card">
+        <img src="gambar/theHungerGames.jpeg" alt="">
+        The Hunger Games
+      </div><br>
+    </div><p align="center">Copyright &copy; 2025 by Naziya XI RPL 1</p>
+  </div>
+<!-- POPUP TRAILER BOX -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn">&times;</span>
+    <h2 id="popup-title">Judul Film</h2>
+    <p id="popup-desc">Deskripsi film akan muncul di sini...</p>
+    <div class="trailer-container">
+      <video id="popup-video" controls autoplay>
+        <source src="" type="video/mp4">
+        Browser kamu tidak mendukung video tag.
+      </video>
+        
+    </div>
+  </div>
+</div>
+
+<script src="menu.js"></script>
+
+</body>
+</html>
+
